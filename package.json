@@ -1,8 +1,11 @@
 {
-  "name": "image-gen",
+  "name": "@iflow-mcp/image-gen-mcp",
   "version": "0.1.0",
   "description": "Generate images using Automatic1111/ForgeUI API",
   "type": "module",
+  "bin": {
+    "image-gen-mcp": "build/index.js"
+  },
   "scripts": {
     "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
     "watch": "tsc -w",
